@@ -1,0 +1,436 @@
+# Go Learning Projects - Comprehensive .gitignore
+
+# ==============================================================================
+# Go specific
+# ==============================================================================
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build output
+bin/
+build/
+dist/
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.out
+coverage.html
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Dependency directories (remove the comment below to include it)
+vendor/
+
+# Go module proxy cache
+/go/pkg/mod/
+
+# IDE specific Go files
+*.swp
+*.swo
+*~
+
+# ==============================================================================
+# Environment and Configuration
+# ==============================================================================
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Configuration files with secrets
+config/secrets.yml
+config/database.yml
+*.key
+*.pem
+*.crt
+*.p12
+
+# ==============================================================================
+# Database
+# ==============================================================================
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# PostgreSQL
+*.sql.gz
+/postgres-data/
+/pgdata/
+
+# Database dumps
+*.dump
+*.sql
+
+# ==============================================================================
+# Docker
+# ==============================================================================
+# Docker files we might generate
+.dockerignore.generated
+docker-compose.override.yml
+docker-compose.local.yml
+
+# Docker volumes data
+/docker-data/
+/volumes/
+
+# ==============================================================================
+# AWS and Cloud
+# ==============================================================================
+# AWS credentials
+.aws/credentials
+.aws/config
+
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform/
+.terraform.lock.hcl
+terraform.tfplan
+terraform.tfplan.json
+
+# Terraform crash logs
+crash.log
+
+# CDK
+cdk.out/
+.cdk.staging/
+cdk.context.json
+
+# ==============================================================================
+# Logs and Debug
+# ==============================================================================
+# Log files
+*.log
+logs/
+/log/
+
+# Debug files
+debug
+debug.test
+__debug_bin
+
+# Application logs
+app.log
+error.log
+access.log
+*.log.*
+
+# ==============================================================================
+# Testing
+# ==============================================================================
+# Test coverage
+coverage/
+.nyc_output/
+
+# Test reports
+test-results/
+test-reports/
+junit.xml
+
+# Benchmark results
+*.bench
+
+# ==============================================================================
+# IDE and Editors
+# ==============================================================================
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+.vscode/tasks.json
+# Keep .vscode/settings.json.example for sharing settings
+
+# GoLand / IntelliJ
+.idea/
+*.iml
+*.iws
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# ==============================================================================
+# Operating System
+# ==============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==============================================================================
+# Development Tools and Utilities
+# ==============================================================================
+# Node.js (for frontend parts of some projects)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+
+# Python (for tools and scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# ==============================================================================
+# Monitoring and Observability
+# ==============================================================================
+# Prometheus data
+/prometheus-data/
+
+# Grafana data
+/grafana-data/
+
+# Jaeger data
+/jaeger-data/
+
+# Log aggregation
+/elasticsearch-data/
+/kibana-data/
+
+# ==============================================================================
+# Temporary and Cache Files
+# ==============================================================================
+# Temporary files
+tmp/
+temp/
+.tmp/
+.cache/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Cache directories
+.cache/
+cache/
+
+# ==============================================================================
+# Project Specific Ignores
+# ==============================================================================
+# CLI Task Manager
+01-cli-task-manager/task-manager
+01-cli-task-manager/tasks.db
+
+# API Projects
+*/swagger.json
+*/swagger.yaml
+*/docs/swagger/
+
+# Build artifacts for all projects
+*/bin/
+*/build/
+*/dist/
+
+# Project specific configs
+*/config/local.yml
+*/config/development.yml
+
+# Generated protobuf files
+*.pb.go
+*_grpc.pb.go
+
+# Migration files (keep structure, ignore data)
+*/migrations/*.sql.executed
+
+# ==============================================================================
+# Security and Secrets
+# ==============================================================================
+# Private keys and certificates
+*.key
+*.pem
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# JWT secrets
+jwt.secret
+*.jwt
+
+# API keys and tokens
+.api-keys
+.tokens
+secrets/
+
+# GPG keys
+*.gpg
+*.asc
+
+# ==============================================================================
+# Documentation Generated Files
+# ==============================================================================
+# Generated documentation
+/docs/build/
+/docs/_build/
+/site/
+
+# Swagger/OpenAPI generated files
+swagger-ui/
+redoc-static.html
+
+# ==============================================================================
+# Kubernetes and Container Orchestration
+# ==============================================================================
+# Kubernetes local development
+/k8s-local/
+*.kubeconfig
+
+# Helm
+charts/*.tgz
+.helmignore
+
+# Skaffold
+skaffold.yaml.local
+
+# ==============================================================================
+# Miscellaneous
+# ==============================================================================
+# Compiled protocol buffers
+*.pb
+*.pb.cc
+*.pb.h
+
+# Benchmark results
+*.bench
+benchmarks/
+
+# Performance profiles
+*.pprof
+profile.out
+mem.out
+cpu.out
+
+# Runtime files
+*.pid
+*.sock
+
+# Lock files (except go.sum which we want to track)
+!go.sum
+package-lock.json
+yarn.lock
+
+# ==============================================================================
+# Keep These Files (Explicitly Include)
+# ==============================================================================
+# Important: Use ! to explicitly include files that might be ignored by patterns above
+
+# Keep example files
+!*.example
+!.env.example
+!config/*.example.*
+
+# Keep README files
+!README*
+!readme*
+
+# Keep license files
+!LICENSE*
+!COPYING*
+
+# Keep documentation
+!docs/
+!*.md
+
+# Keep Go module files
+!go.mod
+!go.sum
+
+# Keep Dockerfiles
+!Dockerfile*
+!docker-compose*.yml
+
+# Keep Makefiles
+!Makefile
+!makefile
+
+# Keep CI/CD configs
+!.github/
+!.gitlabci.yml
+!.travis.yml
+!.circleci/
+
+# Keep infrastructure code
+!*/infrastructure/
+!terraform/
+!*.tf
+!*.hcl
