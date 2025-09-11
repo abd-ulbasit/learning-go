@@ -1,0 +1,18 @@
+# Task Manager Configuration File
+# Save this as .task-manager.yaml in your home directory or project root
+
+database:
+  host: localhost
+  port: 5432
+  user: postgres
+  password: password
+  dbname: taskmanager
+  sslmode: disable
+
+# You can also use environment variables:
+# DATABASE_HOST=localhost
+# DATABASE_PORT=5432
+# DATABASE_USER=postgres
+# DATABASE_PASSWORD=password
+# DATABASE_DBNAME=taskmanager
+# DATABASE_SSLMODE=disable

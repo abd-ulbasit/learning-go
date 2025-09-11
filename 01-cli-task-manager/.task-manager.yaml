@@ -1,0 +1,7 @@
+database:
+  host: localhost
+  port: 5434
+  user: postgres
+  password: password
+  dbname: taskmanager
+  sslmode: disable
